@@ -1,0 +1,42 @@
+{
+  "name": "Google News Brand Mention Monitor",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "hours", "hoursInterval": 6 }]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Every 6 Hours",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/miskic~google-news-scraper/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            { "name": "token", "value": "={{$env.APIFY_TOKEN}}" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"queries\": [\"\\\"Your Brand\\\"\", \"competitor launch\"],\n  \"country\": \"us\",\n  \"timeframe\": \"24h\",\n  \"maxArticles\": 30,\n  \"onlyNew\": true,\n  \"monitorName\": \"n8n-brand-mentions\"\n}"
+      },
+      "id": "fetch-news",
+      "name": "Fetch New Google News Mentions",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [520, 300]
+    }
+  ],
+  "connections": {
+    "Every 6 Hours": {
+      "main": [[{ "node": "Fetch New Google News Mentions", "type": "main", "index": 0 }]]
+    }
+  }
+}

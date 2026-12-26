@@ -1,0 +1,36 @@
+[
+  {
+    "articleId": "7857054aa29a981629d6",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "googleUrl": null,
+    "source": "OpenAI",
+    "sourceDomain": "openai.com",
+    "snippet": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "publishedAt": "2026-12-23T20:13:23.232Z",
+    "publishedRaw": "3 days ago",
+    "imageUrl": null,
+    "position": 1,
+    "query": "openai",
+    "country": "us",
+    "language": "en",
+    "scrapedAt": "2026-12-26T20:13:23.235Z"
+  },
+  {
+    "articleId": "496dd7e422478255d066",
+    "title": "If AI is so good, why is no one using it?",
+    "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+    "googleUrl": null,
+    "source": "The Guardian",
+    "sourceDomain": "theguardian.com",
+    "snippet": "Economists weigh enterprise AI adoption curves across major industries.",
+    "publishedAt": "2026-12-26T16:13:12.883Z",
+    "publishedRaw": "4 hours ago",
+    "imageUrl": null,
+    "position": 1,
+    "query": "artificial intelligence",
+    "country": "us",
+    "language": "en",
+    "scrapedAt": "2026-12-26T20:13:12.883Z"
+  }
+]
