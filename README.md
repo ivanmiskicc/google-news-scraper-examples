@@ -72,12 +72,14 @@ https://mcp.apify.com?tools=miskic/google-news-scraper
 
 | Field | What it does | Example |
 |---|---|---|
-| `queries` | Search queries, brand names, tickers or `site:` operators | `["\"Your Brand\"", "openai"]` |
+| `queries` / `topics` | Search queries, `site:` operators, or categories (`TECHNOLOGY`, `FINANCE`, `BUSINESS`…) | `["\"Your Brand\""]` / `["TECHNOLOGY"]` |
+| `exactPhrase` / `excludeTerms` / `inTitleOnly` | Precision search operators ($0 filtered rows) | `"Series B"` / `["rumor"]` / `true` |
 | `country` / `language` | Regional Google News edition (`us`, `gb`, `de`, `fr`, `hr`…) | `"us"` / `"en"` |
 | `maxArticles` | Max articles per query (1–300; 50 on Free) | `50` |
 | `timeframe` | Freshness window: `any`, `1h`, `24h`, `7d`, `30d`, `1y` | `"24h"` |
 | `dateFrom` / `dateTo` | Exact ISO date window ($0 for filtered articles) | `"2026-12-01"` / `"2026-12-26"` |
 | `includeSources` / `excludeSources` | Publisher allowlist or denylist ($0 filtered) | `["Reuters"]` / `["PR Newswire"]` |
+| `extractFullText` | Optional paid add-on ($1.00/1K): return full article Markdown, word count & author | `true` |
 | `onlyNew` / `monitorName` | Return only brand-new articles not seen in previous runs | `true` / `"brand-mentions-daily"` |
 
 ## Use cases
